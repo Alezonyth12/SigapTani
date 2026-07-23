@@ -21,7 +21,6 @@ https://github.com/Alezonyth12/SigapTani
 
 ## 👥 Anggota Kelompok
 
-- Ale
-- Nama Anggota 2
-- Nama Anggota 3
-- Nama Anggota 4
+- Dissya Alzena (24.01.53.0025)
+- Anisa Syifa Puspasari (24.01.53.0031)
+- Riris Rahmawati (24.01.53.0034)
